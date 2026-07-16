@@ -1,0 +1,11 @@
+{
+  "name": "sponsored-cctp-extension-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lint": "solhint 'src/**/*.sol'"
+  },
+  "devDependencies": {
+    "solhint": "6.0.3"
+  }
+}
